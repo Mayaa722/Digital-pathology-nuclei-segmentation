@@ -1,1 +1,1 @@
-# DeepLearning_Digital-pathology-nuclei-segmentation
+# Digital-pathology-nuclei-segmentation
