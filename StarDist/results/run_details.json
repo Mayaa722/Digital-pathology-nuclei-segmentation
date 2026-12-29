@@ -1,0 +1,66 @@
+{
+  "manifest_sha256": "c408fce6fbd2457b2539ccb11c0601372e0fbd4aa274b680e8ea6d0611ece943",
+  "seed": 42,
+  "tensorflow": "2.21.0",
+  "stardist": "0.9.2",
+  "pretrained": "2D_versatile_he",
+  "devices": 2,
+  "batch": 16,
+  "steps_per_epoch": 50,
+  "start_learning_rate": 0.0002,
+  "schedule": "cosine",
+  "patch": 256,
+  "loss": "BCE + 0.2 * MAE",
+  "clahe_clip": 2.0,
+  "sharpen": 0.4,
+  "plans": {
+    "P0": {
+      "label": "P0 Original",
+      "clahe": false,
+      "sharpen": false,
+      "stain": false
+    },
+    "P1": {
+      "label": "P1 CLAHE",
+      "clahe": true,
+      "sharpen": false,
+      "stain": false
+    },
+    "P2": {
+      "label": "P2 CLAHE + sharpen",
+      "clahe": true,
+      "sharpen": true,
+      "stain": false
+    },
+    "P3": {
+      "label": "P3 P0 + stain",
+      "clahe": false,
+      "sharpen": false,
+      "stain": true
+    }
+  },
+  "winner": "P3",
+  "checkpoint_rule": "best validation PQ, every 5 epochs",
+  "final_models": {
+    "winner": {
+      "plan": "P3 P0 + stain",
+      "epochs": 100,
+      "best_epoch": 85,
+      "prob_thresh": 0.5,
+      "nms_thresh": 0.3,
+      "parameters": 1425761,
+      "training_minutes": 28.2,
+      "seconds_per_image": 0.118
+    },
+    "baseline": {
+      "plan": "P0 Original",
+      "epochs": 100,
+      "best_epoch": 45,
+      "prob_thresh": 0.5,
+      "nms_thresh": 0.2,
+      "parameters": 1425761,
+      "training_minutes": 23.4,
+      "seconds_per_image": 0.11
+    }
+  }
+}

@@ -1,0 +1,5 @@
+,True nuclei,Missed,False positives,Merges per 100 nuclei,Splits per 100 nuclei
+"P3 P0 + stain, seen test",3538,23.6%,15.4%,7.885811192764273,3.730921424533635
+"P3 P0 + stain, unseen test",4878,16.9%,13.6%,4.428044280442805,4.202542025420255
+"P0 Original, seen test",3538,26.1%,14.0%,7.687959299039005,2.5438100621820237
+"P0 Original, unseen test",4878,18.4%,12.5%,4.551045510455104,3.6080360803608036

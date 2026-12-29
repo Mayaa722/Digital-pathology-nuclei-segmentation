@@ -1,0 +1,5 @@
+,Images,Tissues,Nuclei,Used for
+train,386,27,17105,Training
+val,86,27,4165,"Choosing the plan, epoch and thresholds"
+seen_test,86,27,3882,"Final score, known tissues"
+unseen_test,107,4,5546,"Final score, new tissues"

@@ -1,0 +1,9 @@
+,Protocol,Dice,PQ
+Shallow U-Net,"Paper, 5-fold",0.788,0.427
+Deep U-Net,"Paper, 5-fold",0.797,0.404
+Attention U-Net,"Paper, 5-fold",0.805,0.364
+Residual Attention U-Net,"Paper, 5-fold",0.814,0.369
+Two-stage U-Net,"Paper, 5-fold",0.766,0.472
+Dual Decoder U-Net,"Paper, 5-fold",0.794,0.513
+"StarDist (ours), seen test",Team split,0.7850510204436614,0.5812751930808923
+"StarDist (ours), unseen test",Team split,0.8333092118819528,0.6441324252640876
